@@ -1,0 +1,545 @@
+/* ==========================================================================
+   Hero Section Custom Styles
+   Designed for modern aesthetics, responsive spacing, and typography
+   ========================================================================== */
+
+/* Main Container */
+.hero-wrapper {
+    padding: 2.5rem 1rem 1rem 1rem;
+    border-radius: 16px;
+    margin-bottom: 2rem;
+}
+
+/* Dynamic Gradient Title */
+.hero-title {
+    font-size: 3.2rem !important;
+    font-weight: 800 !important;
+    line-height: 1.2 !important;
+    margin-bottom: 0.5rem !important;
+    padding-bottom: 0.2rem !important;
+    background: -webkit-linear-gradient(45deg, #2563EB, #4F8BF9);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Distinct Subtitle */
+.hero-subtitle {
+    font-size: 1.4rem !important;
+    font-weight: 600 !important;
+    color: #4F8BF9;
+    margin-bottom: 1.2rem !important;
+    letter-spacing: 0.5px;
+}
+
+/* Clean, readable description text */
+.hero-description {
+    font-size: 1.15rem !important;
+    font-weight: 400 !important;
+    line-height: 1.6 !important;
+    color: #4A5568;
+    margin-bottom: 2rem !important;
+}
+
+/* Image Container with subtle hover effect */
+.hero-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    padding: 0.5rem;
+}
+
+.hero-image-container img {
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-image-container img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* Fallback graphic if image is missing */
+.hero-placeholder {
+    height: 100%; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    background: linear-gradient(135deg, rgba(79,139,249,0.1) 0%, rgba(37,99,235,0.05) 100%);
+    border: 1px dashed rgba(79,139,249,0.3);
+    border-radius: 16px; 
+    padding: 3rem; 
+    min-height: 300px;
+}
+
+/* Simple float animation for the fallback icon */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+/* ==========================================================================
+   Sidebar Custom Styles
+   Clean typography, custom data cards, and proper hierarchy
+   ========================================================================== */
+
+/* Title Formatting */
+.sidebar-title {
+    font-size: 1.3rem !important;
+    font-weight: 800 !important;
+    color: #2563EB;
+    margin-top: 0.5rem;
+    line-height: 1.2;
+}
+
+/* Version Tag */
+.sidebar-version {
+    font-size: 0.8rem !important;
+    font-weight: 500 !important;
+    color: #6B7280;
+    margin-top: 0.2rem;
+}
+
+/* Modern Status Card Box */
+.status-card {
+    background-color: rgba(243, 244, 246, 0.6);
+    border: 1px solid rgba(229, 231, 235, 1);
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin-bottom: 0.5rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    transition: background-color 0.3s ease;
+}
+
+.status-card:hover {
+    background-color: rgba(243, 244, 246, 0.9);
+}
+
+/* Animated Glowing Status Dot */
+.status-indicator {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+/* Section Header Typography */
+.sidebar-section-title {
+    font-size: 0.75rem !important;
+    font-weight: 700 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #9CA3AF;
+    margin-bottom: 0.6rem;
+}
+
+/* Details and Information */
+.project-info {
+    font-size: 0.85rem !important;
+    color: #4B5563;
+    line-height: 1.5;
+}
+
+.project-info b {
+    color: #1F2937;
+    font-weight: 600;
+}
+
+/* ==========================================================================
+   Dashboard & Metric Cards Custom Styles
+   Premium KPI Cards, Section Titles, Lists, and Badges
+   ========================================================================== */
+
+/* KPI Metric Card Outer Box */
+.metric-card-box {
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(229, 231, 235, 1);
+    border-radius: 12px;
+    padding: 1rem 1.2rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    margin-bottom: 0.5rem;
+}
+
+.metric-card-box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+.metric-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.4rem;
+}
+
+.metric-card-label {
+    font-size: 0.85rem !important;
+    font-weight: 600 !important;
+    color: #6B7280;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.metric-card-icon {
+    font-size: 1.3rem !important;
+}
+
+.metric-card-body {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+    margin-bottom: 0.2rem;
+}
+
+.metric-card-value {
+    font-size: 1.8rem !important;
+    font-weight: 800 !important;
+    color: #111827;
+    line-height: 1.1;
+}
+
+/* Trend Badges */
+.metric-delta {
+    font-size: 0.75rem !important;
+    font-weight: 700 !important;
+    padding: 2px 8px;
+    border-radius: 12px;
+    display: inline-block;
+}
+
+.metric-delta-pos {
+    background-color: rgba(209, 250, 229, 1);
+    color: #065F46;
+}
+
+.metric-delta-neg {
+    background-color: rgba(254, 226, 226, 1);
+    color: #991B1B;
+}
+
+.metric-delta-neutral {
+    background-color: rgba(243, 244, 246, 1);
+    color: #374151;
+}
+
+.metric-subtext {
+    font-size: 0.75rem !important;
+    color: #9CA3AF;
+    margin-top: 0.2rem;
+}
+
+/* Section Titles inside Dashboard */
+.dashboard-card-title {
+    font-size: 1.15rem !important;
+    font-weight: 700 !important;
+    color: #1F2937;
+    margin-bottom: 0.2rem;
+}
+
+/* Recent Activity Cards */
+.activity-card {
+    background-color: rgba(249, 250, 251, 0.8);
+    border-left: 3px solid #2563EB;
+    border-radius: 6px;
+    padding: 0.8rem 1rem;
+    margin-bottom: 0.6rem;
+}
+
+.activity-title {
+    font-size: 0.9rem !important;
+    font-weight: 600 !important;
+    color: #1F2937;
+}
+
+.activity-desc {
+    font-size: 0.8rem !important;
+    color: #6B7280;
+    margin-top: 0.2rem;
+}
+
+/* Activity Badges */
+.activity-badge {
+    font-size: 0.7rem !important;
+    font-weight: 600 !important;
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+.badge-success { background-color: #D1FAE5; color: #065F46; }
+.badge-info { background-color: #DBEAFE; color: #1E40AF; }
+.badge-warning { background-color: #FEF3C7; color: #92400E; }
+
+/* List Item Cards (Reports & Files) */
+.list-item-card {
+    background-color: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(229, 231, 235, 1);
+    border-radius: 8px;
+    padding: 0.7rem 0.9rem;
+    margin-bottom: 0.5rem;
+    transition: background-color 0.2s ease;
+}
+
+.list-item-card:hover {
+    background-color: rgba(243, 244, 246, 0.7);
+}
+
+.list-item-title {
+    font-size: 0.88rem !important;
+    font-weight: 600 !important;
+    color: #111827;
+}
+
+.list-item-meta {
+    font-size: 0.75rem !important;
+    color: #6B7280;
+}
+
+.file-type-tag {
+    font-size: 0.7rem !important;
+    font-weight: 700 !important;
+    padding: 2px 6px;
+    border-radius: 4px;
+    background-color: #E0E7FF;
+    color: #3730A3;
+}
+
+/* ==========================================================================
+   Form Components Custom Styles
+   Glassmorphism cards, rounded inputs, custom alerts, smooth hover animations
+   ========================================================================== */
+
+/* Section Titles & Subtitles for Forms */
+.form-section-header {
+    margin-bottom: 1.5rem;
+}
+
+.form-section-title {
+    font-size: 1.35rem !important;
+    font-weight: 800 !important;
+    color: #1E293B;
+    display: block;
+    margin-bottom: 0.2rem;
+}
+
+.form-section-sub {
+    font-size: 0.9rem !important;
+    color: #64748B;
+    display: block;
+}
+
+/* Required Field Indicator */
+.required-star {
+    color: #EF4444;
+    font-weight: bold;
+    margin-left: 2px;
+}
+
+/* Modern Glassmorphism Alert Containers */
+.custom-alert-box {
+    border-radius: 12px;
+    padding: 1rem 1.2rem;
+    margin: 1rem 0;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+    transition: transform 0.2s ease;
+}
+
+.custom-alert-box:hover {
+    transform: translateY(-1px);
+}
+
+.custom-alert-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 0.3rem;
+}
+
+.custom-alert-icon {
+    font-size: 1.1rem;
+}
+
+.custom-alert-title {
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.custom-alert-body {
+    font-size: 0.88rem;
+    line-height: 1.5;
+    padding-left: 28px;
+}
+
+/* Alert Themes */
+.custom-alert-success {
+    background-color: rgba(236, 253, 245, 0.85);
+    border: 1px solid rgba(167, 243, 208, 0.8);
+    border-left: 4px solid #10B981;
+    color: #064E3B;
+}
+
+.custom-alert-error {
+    background-color: rgba(254, 242, 242, 0.85);
+    border: 1px solid rgba(254, 202, 202, 0.8);
+    border-left: 4px solid #EF4444;
+    color: #7F1D1D;
+}
+
+.custom-alert-warning {
+    background-color: rgba(255, 251, 235, 0.85);
+    border: 1px solid rgba(253, 230, 138, 0.8);
+    border-left: 4px solid #F59E0B;
+    color: #78350F;
+}
+
+.custom-alert-info {
+    background-color: rgba(239, 246, 255, 0.85);
+    border: 1px solid rgba(191, 219, 254, 0.8);
+    border-left: 4px solid #2563EB;
+    color: #1E3A8A;
+}
+
+/* Rounded Form Input Overrides (Native Streamlit Customization) */
+div[data-baseweb="input"] > div {
+    border-radius: 8px !important;
+    border-color: #CBD5E1 !important;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+div[data-baseweb="input"] > div:focus-within {
+    border-color: #2563EB !important;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15) !important;
+}
+
+div[data-baseweb="select"] > div {
+    border-radius: 8px !important;
+}
+
+textarea {
+    border-radius: 8px !important;
+}
+
+/* Upload Dropzone Styling */
+section[data-testid="stFileUploadDropzone"] {
+    border-radius: 12px !important;
+    border: 2px dashed #94A3B8 !important;
+    background-color: rgba(248, 250, 252, 0.6) !important;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+section[data-testid="stFileUploadDropzone"]:hover {
+    border-color: #2563EB !important;
+    background-color: rgba(239, 246, 255, 0.5) !important;
+}
+
+/* ==========================================================================
+   Dark Mode Support (Adapts automatically based on Streamlit Theme)
+   ========================================================================== */
+@media (prefers-color-scheme: dark) {
+    /* Hero section dark mode */
+    .hero-title {
+        background: -webkit-linear-gradient(45deg, #60A5FA, #93C5FD);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+    .hero-subtitle { color: #60A5FA; }
+    .hero-description { color: #D1D5DB; }
+    .hero-placeholder {
+        background: linear-gradient(135deg, rgba(96,165,250,0.1) 0%, rgba(147,197,253,0.05) 100%);
+        border: 1px dashed rgba(96,165,250,0.2);
+    }
+    
+    /* Sidebar section dark mode */
+    .sidebar-title { color: #60A5FA; }
+    .sidebar-version { color: #9CA3AF; }
+    .sidebar-section-title { color: #6B7280; }
+    
+    .status-card {
+        background-color: rgba(31, 41, 55, 0.4);
+        border-color: rgba(55, 65, 81, 1);
+    }
+    .status-card:hover {
+        background-color: rgba(31, 41, 55, 0.7);
+    }
+    
+    .project-info { color: #D1D5DB; }
+    .project-info b { color: #F3F4F6; }
+
+    /* Dashboard section dark mode */
+    .metric-card-box {
+        background-color: rgba(17, 24, 39, 0.7);
+        border-color: rgba(55, 65, 81, 1);
+    }
+    .metric-card-label { color: #9CA3AF; }
+    .metric-card-value { color: #F9FAFB; }
+    .metric-subtext { color: #6B7280; }
+
+    .metric-delta-pos { background-color: rgba(6, 78, 59, 0.5); color: #6EE7B7; }
+    .metric-delta-neg { background-color: rgba(127, 29, 29, 0.5); color: #FCA5A5; }
+    .metric-delta-neutral { background-color: rgba(55, 65, 81, 0.5); color: #D1D5DB; }
+
+    .dashboard-card-title { color: #F3F4F6; }
+
+    .activity-card {
+        background-color: rgba(31, 41, 55, 0.5);
+        border-left-color: #60A5FA;
+    }
+    .activity-title { color: #F3F4F6; }
+    .activity-desc { color: #9CA3AF; }
+
+    .badge-success { background-color: rgba(6, 78, 59, 0.6); color: #A7F3D0; }
+    .badge-info { background-color: rgba(30, 58, 138, 0.6); color: #BFDBFE; }
+    .badge-warning { background-color: rgba(120, 53, 15, 0.6); color: #FDE68A; }
+
+    .list-item-card {
+        background-color: rgba(31, 41, 55, 0.5);
+        border-color: rgba(55, 65, 81, 1);
+    }
+    .list-item-card:hover {
+        background-color: rgba(55, 65, 81, 0.6);
+    }
+    .list-item-title { color: #F3F4F6; }
+    .list-item-meta { color: #9CA3AF; }
+    .file-type-tag { background-color: rgba(49, 46, 129, 0.6); color: #C7D2FE; }
+
+    /* Form Components dark mode */
+    .form-section-title { color: #F8FAFC; }
+    .form-section-sub { color: #94A3B8; }
+
+    .custom-alert-success {
+        background-color: rgba(6, 78, 59, 0.4);
+        border-color: rgba(16, 185, 129, 0.3);
+        color: #A7F3D0;
+    }
+
+    .custom-alert-error {
+        background-color: rgba(127, 29, 29, 0.4);
+        border-color: rgba(239, 68, 68, 0.3);
+        color: #FCA5A5;
+    }
+
+    .custom-alert-warning {
+        background-color: rgba(120, 53, 15, 0.4);
+        border-color: rgba(245, 158, 11, 0.3);
+        color: #FDE68A;
+    }
+
+    .custom-alert-info {
+        background-color: rgba(30, 58, 138, 0.4);
+        border-color: rgba(37, 99, 235, 0.3);
+        color: #BFDBFE;
+    }
+
+    section[data-testid="stFileUploadDropzone"] {
+        background-color: rgba(30, 41, 59, 0.4) !important;
+        border-color: #475569 !important;
+    }
+    section[data-testid="stFileUploadDropzone"]:hover {
+        border-color: #60A5FA !important;
+        background-color: rgba(30, 58, 138, 0.2) !important;
+    }
+}
